@@ -6,3 +6,6 @@ uvicorn
 opencv-python
 numpy<2
 pillow
+supervision
+scikit-learn
+scipy

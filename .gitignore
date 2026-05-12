@@ -146,6 +146,8 @@ env/
 # Output files (temporär, werden ignoriert)
 outputs/
 
+input.mp4
+
 # Docker
 .docker/
 docker-compose.override.yml
